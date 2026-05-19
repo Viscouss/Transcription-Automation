@@ -1,0 +1,30 @@
+# Environment
+.env
+
+# Virtual environment
+.venv/
+
+# Media files (large recordings)
+*.mp4
+*.mkv
+*.mp3
+*.wav
+*.m4a
+*.webm
+*.ogg
+
+# Generated transcript output
+* raw transcript.md
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE
+.idea/
+
+# Claude Code project-local files (memory, session state)
+.claude/projects/
+.claude/settings.local.json
